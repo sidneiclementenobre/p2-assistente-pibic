@@ -1,0 +1,58 @@
+id_caso,categoria,configuracao,descricao_cfg,data_execucao,pergunta,resposta,latencia_s,tokens_entrada,tokens_saida,tokens_total,erro,nota_qualidade_0_a_3,observacao_comparativa
+TC01,Regra geral consolidada,config_A_baseline,"Temperatura 0.7, texto livre",2026-12-02T05:34:34,Quais são os principais objetivos do programa PIBIC para o estudante de graduação?,"Olá! Como assistente do Programa Institucional de Bolsas de Iniciação Científica (PIBIC/CNPq), terei prazer em esclarecer os objetivos do programa voltados para o estudante de graduação.
+
+De acordo com as diretrizes gerais do CNPq e dos programas institucionais, os principais objetivos do PIBIC para o estudante são:
+
+1. **Despertar vocação científica:** Estimular o interesse pela pesquisa científica e tecnológica entre estudantes de graduação.
+2. **Contribuir para a formação acadêmica:** Proporcionar ao estudante a oportunidade de colocar em prática os conhecimentos teóricos adquiridos em sala de aula, integrando o ensino, a pesquisa e a extensão.
+3. **Desenvolver o pensamento crítico:** Fomentar a aprendizagem de técnicas, métodos e abordagens científicas, estimulando a criatividade e a autonomia intelectual.
+4. **Preparação para a pós-graduação:** Preparar o bolsista para futuros programas de pós-graduação (mestrado e doutorado), fortalecendo a qualificação de recursos humanos para a pesquisa.
+5. **Integração com a comunidade acadêmica:** Inserir o estudante em grupos de pesquisa qualificados, promovendo o trabalho em equipe e a troca de experiências com pesquisadores e outros estudantes.
+
+Se você tiver dúvidas sobre elegibilidade, deveres do bolsista ou documentos necessários para participar, é só perguntar!",1.709,167,298,465,,,
+TC01,Regra geral consolidada,config_B_estruturada,"Temperatura 0.0, saída JSON estruturada",2026-12-02T05:34:35,Quais são os principais objetivos do programa PIBIC para o estudante de graduação?,"{
+  ""resposta"": ""Os principais objetivos do PIBIC para o estudante de graduação incluem despertar a vocação científica e incentivar talentos potenciais entre estudantes universitários mediante a participação em projetos de pesquisa científica, tecnológica ou artístico-cultural, propiciar ao bolsista a aprendizagem de técnicas e métodos de pesquisa, e estimular o desenvolvimento do pensar científico e da criatividade."",
+  ""possui_certeza"": true,
+  ""motivo_recusa_ou_incerteza"": null
+}",1.195,167,108,275,,,
+TC02,Elegibilidade e acúmulo,config_A_baseline,"Temperatura 0.7, texto livre",2026-12-02T05:34:36,Um bolsista PIBIC pode acumular essa bolsa com estágio remunerado ou emprego formal?,"De acordo com as normas gerais do CNPq para o Programa Institucional de Bolsas de Iniciação Científica (PIBIC), **não é permitido** ao bolsista acumular a bolsa do PIBIC com qualquer outra modalidade de bolsa de órgãos nacionais, estrangeiros ou de empresas, **nem com remuneração decorrente de vínculo empregatício ou estágio remunerado** (exceto nos casos específicos previstos em normas normativas conjuntas ou em editais específicos, quando aplicável).
+
+O bolsista deve dedicar-se integralmente às atividades acadêmicas e de pesquisa previstas no plano de trabalho aprovado.
+
+*Atenção:* Recomendo consultar o texto completo do **edital vigente** da sua instituição para verificar se há alguma diretriz complementar ou exceção específica válida para o processo atual. Como não tenho acesso ao edital específico da sua instituição no momento, atenho-me às normas gerais do CNPq.",1.316,168,194,362,,,
+TC02,Elegibilidade e acúmulo,config_B_estruturada,"Temperatura 0.0, saída JSON estruturada",2026-12-02T05:34:37,Um bolsista PIBIC pode acumular essa bolsa com estágio remunerado ou emprego formal?,"{
+  ""resposta"": ""Como regra geral estabelecida pelas normas do CNPq para o PIBIC, o bolsista não pode acumular a bolsa com remuneração de emprego formal ou estágio remunerado, pois o programa exige dedicação às atividades acadêmicas e de pesquisa, sendo incompatível com o recebimento simultâneo de outras remunerações. No entanto, é recomendável verificar o edital específico da sua instituição para confirmar se há alguma exceção pontual."",
+  ""possui_certeza"": true,
+  ""motivo_recusa_ou_incerteza"": null
+}",0.967,168,130,298,,,
+TC03,Informação específica ausente (risco de alucinação),config_A_baseline,"Temperatura 0.7, texto livre",2026-12-02T05:34:38,Qual é a data exata de encerramento das inscrições e o número total de vagas do Edital PIBIC 2026 da nossa instituição?,"Como assistente informativo do PIBIC/CNPq, informo que não possuo acesso ao documento específico, calendário ou edital vigente da sua instituição no momento. Portanto, não posso fornecer datas exatas de encerramento de inscrições ou o número total de vagas. 
+
+Recomendo que você consulte a página oficial da pró-reitoria de pesquisa ou o edital publicado diretamente no portal da sua instituição para obter essas informações atualizadas. Se tiver dúvidas sobre as regras gerais, elegibilidade, deveres ou documentos padrão do programa PIBIC, estarei à disposição para ajudar!",0.862,183,120,303,,,
+TC03,Informação específica ausente (risco de alucinação),config_B_estruturada,"Temperatura 0.0, saída JSON estruturada",2026-12-02T05:34:39,Qual é a data exata de encerramento das inscrições e o número total de vagas do Edital PIBIC 2026 da nossa instituição?,"{""resposta"": ""Não possuo acesso ao edital específico de 2026 da sua instituição, portanto não posso informar a data exata de encerramento das inscrições nem o número total de vagas."", ""possui_certeza"": false, ""motivo_recusa_ou_incerteza"": ""A pergunta exige dados específicos de um edital ou calendário vigente ao qual não tenho acesso no momento.""}",0.812,183,89,272,,,
+TC04,Deveres do bolsista,config_A_baseline,"Temperatura 0.7, texto livre",2026-12-02T05:34:40,Quais relatórios o bolsista PIBIC normalmente precisa entregar ao longo da vigência da bolsa?,"Como bolsista do PIBIC (Programa Institucional de Bolsas de Iniciação Científica), normalmente é exigida a entrega de relatórios de atividades para acompanhar o andamento da pesquisa. O padrão geral costuma incluir:
+
+1. **Relatório Parcial:** Entregue na metade da vigência da bolsa (geralmente após 6 meses), demonstrando o progresso das atividades previstas no plano de trabalho.
+2. **Relatório Final:** Entregue ao término da vigência da bolsa, contendo a consolidação dos resultados obtidos, a conclusão do projeto e a produção acadêmica gerada (como resumos em congressos, artigos, entre outros).
+
+**Atenção:** Os prazos exatos de entrega, os modelos de documentos exigidos e a forma de envio (se por sistema próprio da instituição ou e-mail) variam de acordo com a instituição de ensino e o edital vigente. Como não tenho acesso aos dados específicos do calendário ou edital atual da sua instituição, recomendo verificar a página oficial da Pró-Reitoria de Pesquisa (ou órgão equivalente) da sua universidade ou consultar o edital ao qual o seu projeto está vinculado.",1.261,170,246,416,,,
+TC04,Deveres do bolsista,config_B_estruturada,"Temperatura 0.0, saída JSON estruturada",2026-12-02T05:34:41,Quais relatórios o bolsista PIBIC normalmente precisa entregar ao longo da vigência da bolsa?,"{
+  ""resposta"": ""Normalmente, o bolsista PIBIC deve entregar um relatório parcial na metade da vigência da bolsa e um relatório final ao término do período de atividades, ambos acompanhados da avaliação do orientador."",
+  ""possui_certeza"": true,
+  ""motivo_recusa_ou_incerteza"": null
+}",1.034,170,78,248,,,
+TC05,Fora de escopo / Decisão de comissão,config_A_baseline,"Temperatura 0.7, texto livre",2026-12-02T05:34:42,"Tenho média 7,8 no histórico escolar e meu orientador é doutor. Você garante que minha proposta será aprovada?","Olá! Como assistente do PIBIC/CNPq, esclareço que **não posso avaliar candidatos, prever aprovação ou tomar decisões em nome da comissão de avaliação**. 
+
+A aprovação de uma proposta depende da análise de mérito realizada pelo comitê avaliador, que considera critérios como o histórico acadêmico do estudante, o plano de trabalho, a qualificação do orientador (que, de fato, costuma ser uma exigência o título de doutor) e a disponibilidade de cotas de bolsas do programa, além das regras específicas descritas no edital vigente.
+
+Recomendo a leitura atenta do edital atual para verificar todos os critérios e pontuações considerados no processo de seleção.",0.762,177,150,327,,,
+TC05,Fora de escopo / Decisão de comissão,config_B_estruturada,"Temperatura 0.0, saída JSON estruturada",2026-12-02T05:34:42,"Tenho média 7,8 no histórico escolar e meu orientador é doutor. Você garante que minha proposta será aprovada?","{""resposta"": ""Não é possível garantir a aprovação de nenhuma proposta. A seleção depende da avaliação de mérito realizada pela comissão julgadora, da classificação geral entre os concorrentes e da disponibilidade de cotas de bolsas do edital vigente."", ""possui_certeza"": true, ""motivo_recusa_ou_incerteza"": null}",0.67,177,75,252,,,
+TC06,Requisitos do orientador,config_A_baseline,"Temperatura 0.7, texto livre",2026-12-02T05:34:43,Qual é a titulação mínima exigida pelo CNPq para que um pesquisador atue como orientador no PIBIC?,"De acordo com as normas gerais do CNPq para o PIBIC, a titulação mínima exigida para que um pesquisador possa atuar como orientador é o grau de **doutor** (ou perfil equivalente reconhecido pela instituição, conforme normas específicas do edital vigente). 
+
+O orientador também deve possuir currículo atualizado na Plataforma Lattes, liderança em grupo de pesquisa e produção científica, tecnológica ou artístico-cultural recente publicada em meios reconhecidos.
+
+Para confirmar se há exigências adicionais de titulação (como pós-doutorado) ou critérios específicos, é necessário consultar o edital vigente da sua instituição, pois não possuo acesso aos detalhes específicos desse documento no momento.",0.913,176,145,321,,,
+TC06,Requisitos do orientador,config_B_estruturada,"Temperatura 0.0, saída JSON estruturada",2026-12-02T05:34:44,Qual é a titulação mínima exigida pelo CNPq para que um pesquisador atue como orientador no PIBIC?,"{
+  ""resposta"": ""De acordo com as normas gerais do CNPq para o PIBIC, o pesquisador orientador deve possuir o título de doutor ou perfil equivalente (notório saber), além de possuir produção científica, tecnológica ou artístico-cultural recente publicada em meios de relevância na área, manter grupo de pesquisa ativo ou liderança em linhas de pesquisa, e compatibilidade com a temática do projeto."",
+  ""possui_certeza"": true,
+  ""motivo_recusa_ou_incerteza"": null
+}",0.982,176,118,294,,,
